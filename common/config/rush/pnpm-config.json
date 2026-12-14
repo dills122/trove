@@ -200,6 +200,7 @@
    * PNPM documentation: https://pnpm.io/package_json#pnpmoverrides
    */
   "globalOverrides": {
+    "vite@7.3.2": "7.3.8"
     // "example1": "^1.0.0",
     // "example2": "npm:@company/example2@^1.0.0"
   },
